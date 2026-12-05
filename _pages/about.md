@@ -85,6 +85,7 @@ Conference Reviewer for:
 - International Conference on Service Oriented Computing (ICSOC), 2025
 
 Journal Reviewer for:
+- IEEE Transactions on Machine Learning in Communications and Networking
 - IEEE Transactions on Services Computing (TSC)
 - Frontiers of Computer Science (FCS)
 - International Journal of Computer Vision (IJCV)
